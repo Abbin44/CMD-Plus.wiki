@@ -1,5 +1,17 @@
-Welcome to the CMD-Plus wiki!
+# Welcome to the CMD++ wiki!
 
-Here is a list of all current commands:
+This shell is designed to be as smart as possible, for example by automatically creating output filepaths.
 
-* [Reference link][id/cd] 
+`[]` means the parameter is MANDATORY, the `()` means it's OPTIONAL
+
+## Here is a list of all current commands:
+* [cd](https://github.com/Abbin44/CMD-Plus/wiki/cd)
+* [cp](https://github.com/Abbin44/CMD-Plus/wiki/cp)
+* [mv](https://github.com/Abbin44/CMD-Plus/wiki/mv)
+* [mkdir](https://github.com/Abbin44/CMD-Plus/wiki/mkdir)
+* [mkfile](https://github.com/Abbin44/CMD-Plus/wiki/mkfile)
+* [rm](https://github.com/Abbin44/CMD-Plus/wiki/rm)
+* [exec](https://github.com/Abbin44/CMD-Plus/wiki/exec)
+* [open](https://github.com/Abbin44/CMD-Plus/wiki/open)
+* [extr](https://github.com/Abbin44/CMD-Plus/wiki/extr)
+* [compr](https://github.com/Abbin44/CMD-Plus/wiki/compr)
