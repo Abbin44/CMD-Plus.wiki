@@ -16,7 +16,9 @@ This shell is designed to be as smart as possible, for example by automatically 
 * [extr](https://github.com/Abbin44/CMD-Plus/wiki/extr)
 * [compr](https://github.com/Abbin44/CMD-Plus/wiki/compr)
 * [size](https://github.com/Abbin44/CMD-Plus/wiki/size)
+* [listproc](https://github.com/Abbin44/CMD-Plus/wiki/listproc)
+* [killproc](https://github.com/Abbin44/CMD-Plus/wiki/killproc)
 
 + Wand Editor
-  * [wand](https://github.com/Abbin44/CMD-Plus/wiki/wand) 
-  * [peek](https://github.com/Abbin44/CMD-Plus/wiki/peek) 
+  * [wand](https://github.com/Abbin44/CMD-Plus/wiki/Wand-Editor#commands) 
+  * [peek](https://github.com/Abbin44/CMD-Plus/wiki/Wand-Editor#commands) 
