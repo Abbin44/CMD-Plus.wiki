@@ -15,3 +15,5 @@ This shell is designed to be as smart as possible, for example by automatically 
 * [open](https://github.com/Abbin44/CMD-Plus/wiki/open)
 * [extr](https://github.com/Abbin44/CMD-Plus/wiki/extr)
 * [compr](https://github.com/Abbin44/CMD-Plus/wiki/compr)
+* [size](https://github.com/Abbin44/CMD-Plus/wiki/size)
+
