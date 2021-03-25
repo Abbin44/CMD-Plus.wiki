@@ -17,3 +17,6 @@ This shell is designed to be as smart as possible, for example by automatically 
 * [compr](https://github.com/Abbin44/CMD-Plus/wiki/compr)
 * [size](https://github.com/Abbin44/CMD-Plus/wiki/size)
 
++ Wand Editor
+  * [wand](https://github.com/Abbin44/CMD-Plus/wiki/wand) 
+  * [peek](https://github.com/Abbin44/CMD-Plus/wiki/peek) 
