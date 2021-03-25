@@ -1,6 +1,7 @@
 # Welcome to the CMD++ wiki!
 
 This shell is designed to be as smart as possible, for example by automatically creating output filepaths.
+Some filepaths are restricted to admins, so it is recommended that you always run CMD++ as an administrator, however, it is not necessary.
 
 `[]` means the parameter is MANDATORY, the `()` means it's OPTIONAL
 
