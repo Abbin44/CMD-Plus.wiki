@@ -7,6 +7,7 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 
 ## Here is a list of all current commands:
 * [cd](https://github.com/Abbin44/CMD-Plus/wiki/cd)
+* [ls](https://github.com/Abbin44/CMD-Plus/wiki/ls)
 * [cp](https://github.com/Abbin44/CMD-Plus/wiki/cp)
 * [mv](https://github.com/Abbin44/CMD-Plus/wiki/mv)
 * [mkdir](https://github.com/Abbin44/CMD-Plus/wiki/mkdir)
