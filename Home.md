@@ -19,6 +19,11 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 * [size](https://github.com/Abbin44/CMD-Plus/wiki/size)
 * [listproc](https://github.com/Abbin44/CMD-Plus/wiki/listproc)
 * [killproc](https://github.com/Abbin44/CMD-Plus/wiki/killproc)
+* [batch](https://github.com/Abbin44/CMD-Plus/wiki/batch)
+* [clear](https://github.com/Abbin44/CMD-Plus/wiki/clear)
+* [help](https://github.com/Abbin44/CMD-Plus/wiki/help)
+* [shutdown](https://github.com/Abbin44/CMD-Plus/wiki/shutdown)
+* [exit](https://github.com/Abbin44/CMD-Plus/wiki/exit)
 
 + Wand Editor
   * [wand](https://github.com/Abbin44/CMD-Plus/wiki/Wand-Editor#commands) 
