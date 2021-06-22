@@ -29,3 +29,6 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 + Wand Editor
   * [wand](https://github.com/Abbin44/CMD-Plus/wiki/Wand-Editor#commands) 
   * [peek](https://github.com/Abbin44/CMD-Plus/wiki/Wand-Editor#commands) 
+
++ FTP
+  *[ftp](https://github.com/Abbin44/CMD-Plus/wiki/ftp)
