@@ -32,3 +32,7 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 
 + FTP
   * [ftp](https://github.com/Abbin44/CMD-Plus/wiki/FTP)
+
++ Colors
+  * [fcolor](https://github.com/Abbin44/CMD-Plus/wiki/Colors)
+  * [bcolor](https://github.com/Abbin44/CMD-Plus/wiki/Colors)
