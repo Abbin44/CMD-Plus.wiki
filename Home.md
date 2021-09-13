@@ -9,6 +9,7 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 * [cd](https://github.com/Abbin44/CMD-Plus/wiki/cd)
 * [ls](https://github.com/Abbin44/CMD-Plus/wiki/ls)
 * [cp](https://github.com/Abbin44/CMD-Plus/wiki/cp)
+* [rename](https://github.com/Abbin44/CMD-Plus/wiki/rename)
 * [mv](https://github.com/Abbin44/CMD-Plus/wiki/mv)
 * [mkdir](https://github.com/Abbin44/CMD-Plus/wiki/mkdir)
 * [mkfile](https://github.com/Abbin44/CMD-Plus/wiki/mkfile)
