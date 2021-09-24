@@ -1,8 +1,9 @@
 The wand editor is the built-in text editor in CMD++. There are currently three keyboard shortcuts to know about.
 
- + `CTRL + H`
- + `CTRL + S`
- + `CTRL + Q`
+ + `CTRL + H` This will toggle syntax highlighting
+ + `CTRL + D` This will duplicate the line the cursor is set on
+ + `CTRL + S` This will save and exit the file
+ + `CTRL + Q` This closes the file without saving
 
 ## Commands
 
