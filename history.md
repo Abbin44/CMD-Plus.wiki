@@ -1,0 +1,1 @@
+The history system lets you press the up and down arrows to cycle the last used commands. If you press down while being on the most recently entered command, you will clear the input area. The history is saved in a file at this location `C:\Users\%USERNAME%\AppData\Local\CMD++\cmdHistory.log`.
