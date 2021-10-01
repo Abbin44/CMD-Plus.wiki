@@ -27,6 +27,7 @@ Some information about the command history system can be found here: [history](h
   * [killproc](https://github.com/Abbin44/CMD-Plus/wiki/killproc)
 
 + Misc
+  * [system](https://github.com/Abbin44/CMD-Plus/wiki/system)
   * [batch](https://github.com/Abbin44/CMD-Plus/wiki/batch)
   * [clear](https://github.com/Abbin44/CMD-Plus/wiki/clear)
   * [help](https://github.com/Abbin44/CMD-Plus/wiki/help)
