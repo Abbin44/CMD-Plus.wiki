@@ -3,4 +3,4 @@
 
 
 
-`clear`
+`clear` `clear history`
