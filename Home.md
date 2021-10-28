@@ -7,6 +7,8 @@ Some filepaths are restricted to admins, so it is recommended that you always ru
 
 Some information about the command history system can be found here: [history](https://github.com/Abbin44/CMD-Plus/wiki/history)
 
+Docmentation about Rails can be found [here](https://github.com/Abbin44/CMD-Plus/wiki/Rails)
+
 ## Here is a list of all current commands:
 + File Handling
   * [cd](https://github.com/Abbin44/CMD-Plus/wiki/cd)
